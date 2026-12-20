@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#070b16">
+  <meta name="description" content="Saifullah — BSCS student, aspiring developer and technology enthusiast.">
+  <title>Saifullah | BSCS Student</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="noise"></div>
+  <div class="orb orb-one"></div><div class="orb orb-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#home"><span class="brand-mark">S<span>.</span></span><span id="brandName">SAIFULLAH</span></a>
+    <nav id="mainNav">
+      <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#journey">Journey</a><a href="#contact">Contact</a>
+    </nav>
+    <div class="top-actions"><button class="icon-btn" id="themeToggle" aria-label="Toggle theme" title="Toggle theme">☼</button><button class="menu-btn" id="menuToggle" aria-label="Open menu">☰</button><button class="admin-open" id="adminOpen">Edit site ↗</button></div>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span><span id="availability">OPEN TO LEARNING & OPPORTUNITIES</span></div>
+        <p class="kicker">HELLO, WORLD. I'M</p>
+        <h1 id="heroName">Saifullah<span class="accent">.</span></h1>
+        <h2><span class="muted">I AM A </span><span id="heroTitle" class="gradient-text">BSCS Student</span><span class="cursor">_</span></h2>
+        <p class="hero-description" id="heroIntro">Curious mind. Future builder. Exploring the world of computer science, one line of code at a time.</p>
+        <div class="hero-buttons"><a class="btn btn-primary" href="#projects">Explore my work <span>↗</span></a><a class="btn btn-ghost" href="#contact">Let's connect <span>→</span></a></div>
+        <div class="hero-meta"><span><i class="meta-dot"></i> Islamabad, Pakistan</span><span class="meta-divider"></span><span id="heroFocus">Currently exploring C++ & web development</span></div>
+      </div>
+      <div class="hero-visual">
+        <div class="visual-frame"><div class="frame-corner corner-tl"></div><div class="frame-corner corner-tr"></div><div class="frame-corner corner-bl"></div><div class="frame-corner corner-br"></div>
+          <div class="visual-top"><span>PERSONAL.EXE</span><span class="live-tag">● ONLINE</span></div>
+          <div class="core-wrap"><div class="ring ring-a"></div><div class="ring ring-b"></div><div class="ring ring-c"></div><div class="core"><span class="core-letter">S<span>.</span></span><small>BUILD / LEARN / REPEAT</small></div><span class="orbit-label label-one">C++</span><span class="orbit-label label-two">HTML</span><span class="orbit-label label-three">CSS</span><span class="orbit-label label-four">JS</span></div>
+          <div class="visual-bottom"><span>CREATIVE MINDSET</span><span>V 01.0</span></div>
+        </div>
+        <div class="floating-chip chip-top"><span class="chip-icon">⌘</span><span><b>CODE</b><small>turning ideas real</small></span></div>
+        <div class="floating-chip chip-bottom"><span class="chip-icon">✳</span><span><b>GROWTH MODE</b><small>always learning</small></span></div>
+      </div>
+      <div class="scroll-cue"><span></span> SCROLL TO EXPLORE</div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="section-heading"><p class="section-index">01 / INTRODUCTION</p><h2>A little <span class="gradient-text">about me.</span></h2></div>
+      <div class="about-grid"><div class="about-lead"><span class="quote-mark">“</span><p id="aboutText">I'm Saifullah, a BSCS student with a growing passion for technology and problem-solving. I'm building my foundation in programming and web development, and I enjoy turning what I learn into practical projects.</p></div>
+        <div class="about-stats"><div class="stat"><strong id="statOne">01</strong><span>CURIOUS MIND</span></div><div class="stat"><strong id="statTwo">∞</strong><span>THINGS TO LEARN</span></div><div class="stat"><strong id="statThree">100%</strong><span>GROWTH FOCUSED</span></div></div></div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="section-heading"><p class="section-index">02 / TOOLKIT</p><h2>Skills & <span class="gradient-text">technologies.</span></h2><p class="section-subtitle">The tools I'm learning and using to bring ideas to life.</p></div>
+      <div class="skills-grid" id="skillsGrid"></div>
+    </section>
+
+    <section class="section projects-section" id="projects">
+      <div class="section-heading heading-row"><div><p class="section-index">03 / SELECTED WORK</p><h2>Things I've <span class="gradient-text">built.</span></h2><p class="section-subtitle">A collection of experiments, practice and projects.</p></div><span class="project-count" id="projectCount">02 PROJECTS</span></div>
+      <div class="projects-grid" id="projectsGrid"></div>
+    </section>
+
+    <section class="section journey-section" id="journey">
+      <div class="section-heading"><p class="section-index">04 / THE ROAD SO FAR</p><h2>My learning <span class="gradient-text">journey.</span></h2></div>
+      <div class="timeline" id="timeline"></div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="contact-panel"><div><p class="section-index">05 / GET IN TOUCH</p><h2>Have an idea?<br><span class="gradient-text">Let's talk.</span></h2><p class="contact-copy" id="contactText">I'm always happy to connect, learn from others and explore interesting opportunities.</p></div><div class="contact-links"><a id="emailLink" href="mailto:saifullahd355@gmail.com"><span class="contact-icon">✉</span><span><small>EMAIL ME</small><b id="emailText">saifullahd355@gmail.com</b></span><span class="link-arrow">↗</span></a><a id="githubLink" href="https://github.com/saifullah355-oss" target="_blank" rel="noreferrer"><span class="contact-icon">⌘</span><span><small>GITHUB</small><b id="githubText">saifullah355-oss</b></span><span class="link-arrow">↗</span></a><a id="linkedinLink" href="#" target="_blank" rel="noreferrer" hidden><span class="contact-icon">in</span><span><small>LINKEDIN</small><b id="linkedinText">Connect with me</b></span><span class="link-arrow">↗</span></a></div></div>
+    </section>
+  </main>
+  <footer><a class="brand" href="#home"><span class="brand-mark">S<span>.</span></span><span id="footerName">SAIFULLAH</span></a><p>DESIGNED WITH CURIOSITY · <span id="year"></span></p><a href="#home" class="back-top">BACK TO TOP ↑</a></footer>
+
+  <dialog class="login-dialog" id="loginDialog" aria-labelledby="loginTitle"><form id="loginForm" class="login-card"><p class="section-index">RESTRICTED ACCESS</p><h2 id="loginTitle">Owner <span class="gradient-text">sign in.</span></h2><p class="admin-note">Enter your administrator password to open the portfolio editor.</p><label for="adminPassword">Admin password</label><input id="adminPassword" type="password" autocomplete="current-password" required minlength="12" placeholder="Enter your password"><p id="loginMessage" class="login-message" role="alert"></p><div class="login-actions"><button class="btn btn-ghost" type="button" id="loginCancel">Cancel</button><button class="btn btn-primary" type="submit" id="loginSubmit">Sign in ↗</button></div></form></dialog>
+  <div class="admin-overlay" id="adminOverlay" aria-hidden="true">
+    <div class="admin-panel">
+      <div class="admin-header"><div><p class="section-index">SITE CONTROL CENTER</p><h2>Make it <span class="gradient-text">yours.</span></h2><p class="admin-note">Edit your content, add projects and manage your portfolio. Changes save securely to your live site.</p></div><button class="close-admin" id="adminClose" aria-label="Close editor">×</button></div>
+      <div class="admin-tabs"><button class="tab active" data-tab="profile">Profile</button><button class="tab" data-tab="skillsTab">Skills</button><button class="tab" data-tab="projectsTab">Projects</button><button class="tab" data-tab="journeyTab">Journey</button><button class="tab" data-tab="settingsTab">Settings</button></div>
+      <div class="admin-content">
+        <div class="tab-panel active" id="profile">
+          <div class="form-grid"><label>Your name<input data-field="name" type="text"></label><label>Professional title<input data-field="title" type="text"></label><label>Email<input data-field="email" type="email"></label><label>Location<input data-field="location" type="text"></label><label>GitHub username or URL<input data-field="github" type="text"></label><label>LinkedIn URL<input data-field="linkedin" type="url"></label><label class="full">Short hero introduction<textarea data-field="intro" rows="2"></textarea></label><label class="full">About me<textarea data-field="about" rows="4"></textarea></label><label class="full">Current focus line<input data-field="focus" type="text"></label><label class="full">Contact message<textarea data-field="contactText" rows="2"></textarea></label></div>
+        </div>
+        <div class="tab-panel" id="skillsTab"><div class="editor-intro"><p>Add or remove skills. Keep the level honest and update it as you improve.</p><button class="btn btn-small btn-primary" id="addSkill">+ Add skill</button></div><div id="skillEditor" class="item-editor"></div></div>
+        <div class="tab-panel" id="projectsTab"><div class="editor-intro"><p>Add your own projects, descriptions, technology tags and links.</p><button class="btn btn-small btn-primary" id="addProject">+ Add project</button></div><div id="projectEditor" class="item-editor"></div></div>
+        <div class="tab-panel" id="journeyTab"><div class="editor-intro"><p>Add education milestones, courses and learning goals.</p><button class="btn btn-small btn-primary" id="addJourney">+ Add milestone</button></div><div id="journeyEditor" class="item-editor"></div></div>
+        <div class="tab-panel" id="settingsTab"><div class="settings-card"><h3>Portfolio data</h3><p>Your changes are saved to your live site through a protected server function. Export a backup regularly.</p><div class="settings-actions"><button class="btn btn-primary" id="exportData">Export backup JSON</button><label class="btn btn-ghost file-label">Import backup JSON<input type="file" id="importData" accept="application/json" hidden></label><button class="btn btn-danger" id="resetData">Reset to starter content</button></div></div><div class="settings-card"><h3>Publishing note</h3><p>Published edits are stored in Netlify Blobs and appear for every visitor. Keep your Netlify admin secrets private. A real contact form needs a form service or backend.</p></div></div>
+      </div>
+      <div class="admin-footer"><span id="saveStatus">● Ready</span><div class="admin-footer-actions"><button class="btn btn-ghost" id="adminLogout" type="button">Sign out</button><button class="btn btn-primary" id="doneEditing">Done editing ↗</button></div></div>
+    </div>
+  </div>
+  <div class="toast" id="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>
